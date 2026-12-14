@@ -1,0 +1,1 @@
+window.DOOM_DATA = [];
