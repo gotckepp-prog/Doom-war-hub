@@ -1,1 +1,0 @@
-window.DOOM_RIVALS = {alliances:[{state:837,tag:"LOLZ"},{state:837,tag:"RECH"},{state:838,tag:"KoR7"}],scores:[]};
